@@ -1,0 +1,28 @@
+{
+  "name": "@aggitech/shared-utils",
+  "version": "1.0.0",
+  "description": "Shared utilities for Aggitech applications",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "aggitech",
+    "utils",
+    "utilities",
+    "shared"
+  ],
+  "author": "Aggitech",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5"
+  }
+}
+
+

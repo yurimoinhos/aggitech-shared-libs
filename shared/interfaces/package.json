@@ -1,0 +1,28 @@
+{
+  "name": "@aggitech/shared-interfaces",
+  "version": "1.0.0",
+  "description": "Shared interfaces and types for Aggitech applications",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "aggitech",
+    "interfaces",
+    "types",
+    "shared"
+  ],
+  "author": "Aggitech",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5"
+  }
+}
+
+
